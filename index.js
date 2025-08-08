@@ -2,8 +2,6 @@
 import express from "express";
 import cors from "cors";
 
-const cors = require("cors");
-
 const app = express();
 
 const frontendURL = process.env.FRONTENDURL || "http://localhost:5174/";
